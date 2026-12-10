@@ -1,5 +1,3 @@
-F2026L00163 | Migration Amendment (Temporary Graduate Visa Application Charge) Regulations 2026 | 2026-02-19
-F2026L00216 | Immigration (Education) (Classes of Temporary Visas Eligible for English Courses) Determination 2026 | 2026-02-27
 F2026L00221 | Migration Amendment (Training Visas—Sponsorship Requirements) Regulations 2026 | 2026-03-05
 F2026L00244 | Migration Agents (CPD Activities, Approval of CPD Providers and CPD Provider Standards) Instrument 2026 | 2026-03-11
 F2026L00245 | Migration (Specified Courses and Exams for Registration as a Migration Agent) Instrument 2026 | 2026-03-11
@@ -48,3 +46,5 @@ F2026L01613 | Migration (Subclass 417 (Working Holiday) Visa Pre-Application Pro
 F2026L01614 | Migration (Subclass 462 (Work and Holiday) Visa Pre-application Process) Amendment Determination 2026 | 2026-11-27
 F2026L01615 | Migration (Specified Classes of Persons for Subclass 462 (Work and Holiday) Visa Pre-Application Processes) Instrument 2026 | 2026-11-27
 F2026L01690 | Migration Amendment (Bridging Visa Reform) Regulations 2026 | 2026-12-03
+F2026L01732 | Migration (Arrangements for Bridging visa applications) Amendment Instrument 2026 | 2026-12-09
+F2026L01737 | Migration (Manner for Providing Details of an Event to Immigration) Instrument 2026 | 2026-12-10
