@@ -1,5 +1,3 @@
-F2026L00221 | Migration Amendment (Training Visas—Sponsorship Requirements) Regulations 2026 | 2026-03-05
-F2026L00244 | Migration Agents (CPD Activities, Approval of CPD Providers and CPD Provider Standards) Instrument 2026 | 2026-03-11
 F2026L00245 | Migration (Specified Courses and Exams for Registration as a Migration Agent) Instrument 2026 | 2026-03-11
 F2026L00280 | Migration (United Nations Security Council Resolutions) Instrument 2026 | 2026-03-05
 F2026L00329 | Migration Legislation Amendment (Annual Market Salary Rate) Instrument 2026 | 2026-03-23
@@ -48,3 +46,5 @@ F2026L01615 | Migration (Specified Classes of Persons for Subclass 462 (Work and
 F2026L01690 | Migration Amendment (Bridging Visa Reform) Regulations 2026 | 2026-12-03
 F2026L01732 | Migration (Arrangements for Bridging visa applications) Amendment Instrument 2026 | 2026-12-09
 F2026L01737 | Migration (Manner for Providing Details of an Event to Immigration) Instrument 2026 | 2026-12-10
+F2026L01742 | Migration Amendment (Points Test Reform) Regulations 2026 | 2026-12-10
+F2026L01744 | Migration (Migration Agents Code of Conduct) Amendment Regulations 2026 | 2026-12-10
